@@ -6,10 +6,8 @@
   </Configurations>
   <Folder Name="/solution Items/">
     <File Path=".editorconfig" />
-    <File Path=".gitattributes" />
     <File Path=".gitignore" />
     <File Path=".projects" />
-    <File Path="AGENTS.md" />
     <File Path="alias.ps1" />
     <File Path="Directory.Build.props" />
     <File Path="icon.png" />

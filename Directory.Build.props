@@ -5,13 +5,13 @@
     <ProduceReferenceAssembly>True</ProduceReferenceAssembly>
     <LangVersion>Latest</LangVersion>
     <Nullable>enable</Nullable>
-    <RepositoryUrl>https://github.com/RushuiGuan/codegen</RepositoryUrl>
-    <PackageProjectUrl>https://rushuiguan.github.io/codegen/</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/RushuiGuan/codegen-cli</RepositoryUrl>
+    <PackageProjectUrl>https://rushuiguan.github.io/codegen-cli/</PackageProjectUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>icon.png</PackageIcon>
     <Authors>Rushui Guan</Authors>
-    <PackageReleaseNotes>See https://rushuiguan.github.io/codegen/release-notes</PackageReleaseNotes>
+    <PackageReleaseNotes>See https://rushuiguan.github.io/codegen-cli/release-notes</PackageReleaseNotes>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
     <IncludeSymbols>true</IncludeSymbols>
     <SymbolPackageFormat>snupkg</SymbolPackageFormat>
