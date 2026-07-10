@@ -1,0 +1,19 @@
+{
+	"$schema": "codegen-settings.schema.json",
+	"namespaceModuleMapping": {
+		"Test.Dto": "dto"
+	},
+	"controllerFilters": [
+		{
+			"exclude": "^Test\\.WebApi\\.Controllers\\.(AbsUrl)?RedirectTestController$"
+		},
+		{
+			"exclude": "FilteredController$"
+		}
+	],
+	"controllerMethodFilters": [
+		{
+			"exclude": "FilteredByAll$"
+		}
+	]
+}

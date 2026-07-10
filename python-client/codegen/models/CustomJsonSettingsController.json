@@ -1,0 +1,7 @@
+{
+  "controllerName": "CustomJsonSettings",
+  "route": "api/customjsonsettings",
+  "methods": [],
+  "isObsolete": false,
+  "requiresAuthentication": false
+}

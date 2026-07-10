@@ -1,0 +1,23 @@
+{
+  "controllerName": "PartiallyObsolete",
+  "route": "api/partiallyobsolete",
+  "methods": [
+    {
+      "httpMethod": "Get",
+      "name": "Get",
+      "canCancel": false,
+      "requiresAuthentication": false,
+      "returnTypeText": "System.String",
+      "routeSegments": [
+        {
+          "text": "get"
+        }
+      ],
+      "parameters": [],
+      "hasQueryStringParameter": false,
+      "isObsolete": true
+    }
+  ],
+  "isObsolete": false,
+  "requiresAuthentication": false
+}

@@ -1,0 +1,13 @@
+# packages
+Albatross.CodeGen.CommandLine
+
+# tests
+Albatross.CodeGen.WebClient.CSharp.UnitTest
+Albatross.CodeGen.WebClient.Python.UnitTest
+Albatross.CodeGen.WebClient.UnitTest
+
+# apps
+Albatross.CodeGen.CommandLine
+
+# services
+Test.WebApi

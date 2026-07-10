@@ -1,0 +1,23 @@
+{
+  "controllerName": "Obsolete",
+  "route": "api/obsolete",
+  "methods": [
+    {
+      "httpMethod": "Get",
+      "name": "Get",
+      "canCancel": false,
+      "requiresAuthentication": false,
+      "returnTypeText": "System.String",
+      "routeSegments": [
+        {
+          "text": "get"
+        }
+      ],
+      "parameters": [],
+      "hasQueryStringParameter": false,
+      "isObsolete": false
+    }
+  ],
+  "isObsolete": true,
+  "requiresAuthentication": false
+}
