@@ -30,6 +30,7 @@ namespace Albatross.CodeGen.CommandLine {
 
 		static void RegisterServices(ParseResult result, IServiceCollection services, IApplicationPath applicationPath) {
 			services.AddSingleton(applicationPath);
+			services.AddSingleton<ICommandErrorHandler, Albatross.CommandLine.Outputs.GlobalErrorHandler>();
 			services.RegisterCommands();
 			services.AddWebClientCodeGen();
 			var key = result.CommandResult.Command.GetCommandKey();

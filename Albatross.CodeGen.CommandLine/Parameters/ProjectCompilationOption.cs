@@ -28,6 +28,13 @@ namespace Albatross.CodeGen.CommandLine.Parameters {
 			var file = result.GetValue(symbol);
 			if (file != null) {
 				var workspace = MSBuildWorkspace.Create();
+				workspace.WorkspaceFailed += (sender, e) => {
+					if (e.Diagnostic.Kind == WorkspaceDiagnosticKind.Failure) {
+						logger.LogError("Workspace failure while loading project: {message}", e.Diagnostic.Message);
+					} else {
+						logger.LogWarning("Workspace warning while loading project: {message}", e.Diagnostic.Message);
+					}
+				};
 				var project = await workspace.OpenProjectAsync(file.FullName);
 				var parseOptions = (CSharpParseOptions)(project.ParseOptions ?? CSharpParseOptions.Default);
 				var compilation = await project.GetCompilationAsync();

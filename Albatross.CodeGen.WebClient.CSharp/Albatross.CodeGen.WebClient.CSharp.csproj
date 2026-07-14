@@ -6,7 +6,7 @@
 	</PropertyGroup>
 	<ItemGroup>
 		<ProjectReference Include="..\Albatross.CodeGen.WebClient\Albatross.CodeGen.WebClient.csproj" />
-		<PackageReference Include="Albatross.CodeGen.CSharp" Version="9.0.6-rc.244" />
+		<PackageReference Include="Albatross.CodeGen.CSharp" Version="9.0.6" />
 		<PackageReference Include="Albatross.Testing" Version="8.0.1" />
 	</ItemGroup>
 	<ItemGroup>
