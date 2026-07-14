@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project>
   <PropertyGroup>
-    <Version>9.0.6</Version>
+    <Version>9.0.7</Version>
     <ProduceReferenceAssembly>True</ProduceReferenceAssembly>
     <LangVersion>Latest</LangVersion>
     <Nullable>enable</Nullable>
@@ -23,7 +23,7 @@
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
   </ItemGroup>
-	<PropertyGroup>
-		<NoWarn>1701;1702;NU1608</NoWarn>
-	</PropertyGroup>
+  <PropertyGroup>
+    <NoWarn>1701;1702;NU1608</NoWarn>
+  </PropertyGroup>
 </Project>
